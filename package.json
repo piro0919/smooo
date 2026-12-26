@@ -41,7 +41,7 @@
     "eslint": "^10.17.0",
     "eslint-config-next": "16.5.3",
     "lefthook": "^2.3.3",
-    "secretlint": "^13.1.0",
+    "secretlint": "^15.1.0",
     "tailwindcss": "^4.3.5",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   }
